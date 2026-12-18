@@ -33,7 +33,7 @@ gem "sqlite3", ">= 2.1"
 gem "rubocop", "~> 1.93"
 gem "rubocop-minitest", "~> 0.40"
 
-gem "rbs", "~> 4.1", require: false
+gem "rbs", "~> 4.3", require: false
 
 gem "yard", "~> 0.9", require: false
 
