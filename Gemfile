@@ -33,9 +33,9 @@ gem "sqlite3", ">= 2.1"
 gem "rubocop", "~> 1.93"
 gem "rubocop-minitest", "~> 0.40"
 
-gem "rbs", "~> 4.1", require: false
+gem "rbs", "~> 4.4", require: false
 
 gem "yard", "~> 0.9", require: false
 
-gem "simplecov", "~> 1.1", require: false
+gem "simplecov", "~> 1.3", require: false
 gem "simplecov_json_formatter", "~> 0.1", require: false
